@@ -78,6 +78,23 @@ High-level task categories that will be created:
 - **Export Quality**: High-fidelity HTML/PDF output matching preview
 - **Search Performance**: <500ms search results for 1000+ note collections
 
+## Tasks Created
+- [ ] 001.md - Project Setup and Framework Selection (parallel: false)
+- [ ] 002.md - Core File Operations (parallel: false)
+- [ ] 003.md - Markdown Engine and Parser (parallel: true)
+- [ ] 004.md - Editor Interface and Split-Pane Layout (parallel: false)
+- [ ] 005.md - File Management and Navigation (parallel: true)
+- [ ] 006.md - Search Functionality (parallel: true)
+- [ ] 007.md - Export System (parallel: true)
+- [ ] 008.md - UI Polish and User Experience (parallel: true)
+- [ ] 009.md - Cross-platform Integration (parallel: true)
+- [ ] 010.md - Testing and Documentation (parallel: false)
+
+Total tasks: 10
+Parallel tasks: 6
+Sequential tasks: 4
+Estimated total effort: 232-308 hours
+
 ## Estimated Effort
 - **Overall Timeline**: 4-5 months development
 - **Team Requirements**: 2-3 developers, 1 designer
